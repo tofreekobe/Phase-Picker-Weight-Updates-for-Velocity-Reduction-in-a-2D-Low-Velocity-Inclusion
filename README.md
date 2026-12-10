@@ -6,10 +6,10 @@
 
 ## 快速复算
 
-安装好 Python 和 NumPy 后，从仓库顶层运行第一条命令即可复算主文的回归和训练窗统计。其余命令分别复算补充实验，并从中英文排版共用的冻结数据重绘六幅图。
+下列命令使用原研究的 Python 3.13.5，在仓库顶层运行。主文的回归和训练窗统计只需 NumPy。S8 实测复算对照表采用原环境的数值容差，请同时使用列出的 NumPy 和 pandas 版本。随后可从两版论文共用的绘图数据重绘六幅图。
 
 ```sh
-python -m pip install numpy pandas matplotlib
+python -m pip install numpy==2.5.4 pandas==3.1.0 matplotlib==3.11.2
 python reproduction/reproduce.py --check --output reproduced.json
 python revision_v12/intervention/verify_compact.py
 python revision_20261208/field/transfer/verify.py
@@ -73,5 +73,5 @@ CEED 作者与 NCEDC 提供本研究的加州记录。NCEDC 希望使用者同�
 
 `revision_20261208/` 与 `revision_v12/` 保留原计算代码和方案，便于核对预处理、张量更新、干预对照与后续校准。历史审计程序包含对早期检查点及旧诊断波形的散列比对，运行它们的完整归档另有数据依赖。上列入口分别说明本仓库能直接复算或重新生成的部分。库中包含模型输入约定和公开下载地址，模型权重、第三方原始地震波形、未公开稿件及大体积训练中间件均由各自来源管理。
 
-**English quick start.** Run `python reproduction/reproduce.py --check` to refit the regressions from the archived representations and recompute the signed window contrasts. Run `python revision_20261208/field/transfer/verify.py` for the independent field-record analysis. The source inventory pins the CEED revision and shards, the INGV INSTANCE v3 sample, and the two SeisBench parent checkpoints. The upstream commands regenerate wavefields, train the pickers, and evaluate the recovered readouts. Field recordings assess picking losses under different sampling weights. The velocity-reduction target is evaluated in simulated media.
+**English quick start.** Use Python 3.13.5 and the package versions in the first command block for the archived numerical checks. Run `python reproduction/reproduce.py --check` to refit the regressions from the archived representations and recompute the signed window contrasts. Run `python revision_20261208/field/transfer/verify.py` for the independent field-record analysis. The source inventory pins the CEED revision and shards, the INGV INSTANCE v3 sample, and the two SeisBench parent checkpoints. The upstream commands regenerate wavefields, train the pickers, and evaluate the recovered readouts. Field recordings assess picking losses under different sampling weights. The velocity-reduction target is evaluated in simulated media.
 
