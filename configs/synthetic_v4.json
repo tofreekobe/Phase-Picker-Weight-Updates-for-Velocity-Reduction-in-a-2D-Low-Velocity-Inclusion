@@ -1,0 +1,247 @@
+{
+  "schema_version": "v4-preparation-1",
+  "status": "inputs_prepared_not_experiment_run",
+  "physics": {
+    "dimension": 2,
+    "waves": "P-SV",
+    "intrinsic_attenuation": false,
+    "free_surface": false,
+    "physical_extent_xz_m": [
+      24000,
+      16000
+    ],
+    "grid_spacing_m": 100.0,
+    "model_shape_yx": [
+      160,
+      240
+    ],
+    "boundary": [
+      "pml",
+      "pml",
+      "pml",
+      "pml"
+    ],
+    "pml_width_cells": 20,
+    "accuracy": 4,
+    "density_kg_m3": 2700.0
+  },
+  "media": [
+    {
+      "medium_id": "M0",
+      "array_shape_yx": [
+        160,
+        240
+      ],
+      "low_velocity_cells": 0,
+      "low_velocity_area_m2": 0,
+      "centroid_x_m": null,
+      "centroid_depth_m": null,
+      "vp_values_m_s": [
+        6000.0
+      ],
+      "vs_values_m_s": [
+        3464.0
+      ],
+      "path": "assets\\synthetic\\M0_si.npz",
+      "sha256": "08855918d5fc0b2ca39fbd2b180afdc6e5c7596209806db89a30be674296b0cb"
+    },
+    {
+      "medium_id": "C1",
+      "array_shape_yx": [
+        160,
+        240
+      ],
+      "low_velocity_cells": 960,
+      "low_velocity_area_m2": 9600000,
+      "centroid_x_m": 8000.0,
+      "centroid_depth_m": 6000.0,
+      "vp_values_m_s": [
+        5520.0,
+        6000.0
+      ],
+      "vs_values_m_s": [
+        3186.8798828125,
+        3464.0
+      ],
+      "path": "assets\\synthetic\\C1_si.npz",
+      "sha256": "99f628e6577205ee456208fcc3b2260c71c66cd5be2bd40ce8f1295ead0d7db3"
+    },
+    {
+      "medium_id": "F1",
+      "array_shape_yx": [
+        160,
+        240
+      ],
+      "low_velocity_cells": 960,
+      "low_velocity_area_m2": 9600000,
+      "centroid_x_m": 8000.0,
+      "centroid_depth_m": 6000.0,
+      "vp_values_m_s": [
+        5520.0,
+        6000.0
+      ],
+      "vs_values_m_s": [
+        3186.8798828125,
+        3464.0
+      ],
+      "path": "assets\\synthetic\\F1_si.npz",
+      "sha256": "4ee68fa54580e6e413661cb674127ee36d2bb0764fbb3e1ec03d585538fe9b49"
+    },
+    {
+      "medium_id": "C2",
+      "array_shape_yx": [
+        160,
+        240
+      ],
+      "low_velocity_cells": 960,
+      "low_velocity_area_m2": 9600000,
+      "centroid_x_m": 12000.0,
+      "centroid_depth_m": 6000.0,
+      "vp_values_m_s": [
+        5520.0,
+        6000.0
+      ],
+      "vs_values_m_s": [
+        3186.8798828125,
+        3464.0
+      ],
+      "path": "assets\\synthetic\\C2_si.npz",
+      "sha256": "7297d91283d8cdb985f8a07509c3da4b9a32d9e2fb4d37d72738404d3f331f6f"
+    },
+    {
+      "medium_id": "F2",
+      "array_shape_yx": [
+        160,
+        240
+      ],
+      "low_velocity_cells": 960,
+      "low_velocity_area_m2": 9600000,
+      "centroid_x_m": 12000.0,
+      "centroid_depth_m": 6000.0,
+      "vp_values_m_s": [
+        5520.0,
+        6000.0
+      ],
+      "vs_values_m_s": [
+        3186.8798828125,
+        3464.0
+      ],
+      "path": "assets\\synthetic\\F2_si.npz",
+      "sha256": "f2c99dfbb5fc5aef361d0a9a26ff3dbd85fb52b40252f7b4d0cd6660be3227df"
+    },
+    {
+      "medium_id": "C3",
+      "array_shape_yx": [
+        160,
+        240
+      ],
+      "low_velocity_cells": 960,
+      "low_velocity_area_m2": 9600000,
+      "centroid_x_m": 16000.0,
+      "centroid_depth_m": 6000.0,
+      "vp_values_m_s": [
+        5520.0,
+        6000.0
+      ],
+      "vs_values_m_s": [
+        3186.8798828125,
+        3464.0
+      ],
+      "path": "assets\\synthetic\\C3_si.npz",
+      "sha256": "a71cbdd92699839b8404b2330cec881f21fb8f4ee243232435be2e86076e0ebc"
+    },
+    {
+      "medium_id": "F3",
+      "array_shape_yx": [
+        160,
+        240
+      ],
+      "low_velocity_cells": 960,
+      "low_velocity_area_m2": 9600000,
+      "centroid_x_m": 16000.0,
+      "centroid_depth_m": 6000.0,
+      "vp_values_m_s": [
+        5520.0,
+        6000.0
+      ],
+      "vs_values_m_s": [
+        3186.8798828125,
+        3464.0
+      ],
+      "path": "assets\\synthetic\\F3_si.npz",
+      "sha256": "2bfb1714124cd80e067490aca30736c17ed3047bae6285ceeedc16f14dce0504"
+    }
+  ],
+  "geometry_path": "assets/synthetic/geometry.json",
+  "source": {
+    "type": "in_plane_double_couple",
+    "main_frequency_hz": 2.0,
+    "alternate_frequency_hz": 1.5,
+    "implementation_reference": "https://ausargeo.com/deepwave/example_moment_tensor",
+    "status": "moment convention, radiation, finite-frequency time reference require scientific preflight before main runs",
+    "chosen_moment_and_orientation": null
+  },
+  "time": {
+    "duration_s": 30.0,
+    "initial_forward_dt_s": 0.005,
+    "forward_steps_including_t0": 6001,
+    "output_sampling_rate_hz": 100,
+    "output_samples": 3001,
+    "resampling": "anti-alias then decimate/interpolate; record actual solver substeps"
+  },
+  "components": {
+    "physical_mapping": {
+      "E": "zero (2D plane)",
+      "N": "vx",
+      "Z": "-vy"
+    },
+    "phasenet_original_v2_input_order": "ENZ",
+    "diting_v2_input_order": "ZNE",
+    "diting_sampling_rate_hz": 50,
+    "rule": "Use each downloaded weight metadata; never reuse one model input contract for another."
+  },
+  "labels": {
+    "phase": "P",
+    "method": "Vp travel time plus validated source-time reference",
+    "gaussian_sigma_s": 0.1,
+    "p_bce_positive_weight": 10,
+    "status": "no labels generated; numerical travel times and source convention not yet validated"
+  },
+  "parameter_analysis": {
+    "include": "all Conv1d and ConvTranspose1d weights",
+    "exclude": [
+      "bias",
+      "BatchNorm affine parameters",
+      "BatchNorm running statistics"
+    ],
+    "batchnorm_and_dropout": "eval mode; gradients enabled",
+    "parameter_names_path": "assets/synthetic/analysis_parameter_list.json"
+  },
+  "noise": {
+    "seeds": [
+      1101,
+      1102,
+      1103
+    ],
+    "scale": "0.05 * per-path M0 P-window RMS",
+    "paired_noise": true,
+    "do_not_force_resulting_snr_equal": true
+  },
+  "counts": {
+    "media": 7,
+    "paired_positions": 3,
+    "sources_per_medium": 8,
+    "receivers_per_source": 12,
+    "main_forward_calls": 56,
+    "main_waveform_records": 672,
+    "noise_augmented_inputs": 2016
+  },
+  "scientific_gates_before_main_runs": [
+    "moment tensor sign, axes, source units and radiation-pattern check",
+    "48-record smoke dataset and P labels overlaid on waveforms",
+    "100m-versus-50m grid convergence and absorbing-boundary contamination check",
+    "parent model input/preprocessing and P response check",
+    "freeze valid path selection using reference M0 only",
+    "freeze analysis rules before opening B source group"
+  ]
+}

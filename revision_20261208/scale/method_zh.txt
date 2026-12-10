@@ -1,0 +1,45 @@
+七档圆形低速体的波形差异复算
+
+方法
+
+固定圆心横坐标 12 km、深度 6 km，背景 P、S 波速度为 6.000、3.464 km/s，密度为 2700 kg/m³。圆内 P、S 波速度同步降低 7% 或 9%，均匀背景记为 M0。半径依次为 0.2、0.4、0.8、1.2、1.6、2.4、3.2 km。采用 100 m 网格、2 Hz 震源矩函数和 100 Hz 输出。每种介质取 S01、S03、S05、S07 四个震源，各配 12 台。15 份存档波形共 720 道，均为二维 P–SV 模拟的 ENZ 记录，E 分量全为零。
+
+同一源检对按 M0 的几何走时加 0.75 s 矩函数峰时计算参考时刻，再乘 100 取最近整数样点 p。48 个 p 均与存档 M0 诊断时刻一致，零起点索引范围 258 至 455。两种异常介质的旧诊断时刻均不用于选窗。比较两种介质的无噪声波形差，在全窗 [0,3001) 或 P 窗 [p−10,p＋90) 计算均方根，除以同道 M0 在 [p−20,p＋20) 窗内均方根的 5%。所有均方根均同时跨三个分量和窗内全部样点计算。该分母是设定的噪声幅度参照，未实际加入随机噪声。
+
+对每一震源，分别计算 12 台比值的中位数和比值严格大于 2 的台站比例。再分别取四个震源对应统计量的中位数。前者至少为 2 且后者至少为 0.5 时，该档达标。四源中位数采用中间两值的平均数。源间最小值及最大值只表示观测范围。原实验仅包含全窗 9% 对 7% 的比较，其余五种组合为先前审阅中增加的敏感性分析。
+
+结果
+
+比较对象       首次达标半径       全窗比值 / 超阈比例       P 窗比值 / 超阈比例
+9% 对 7%          3.2 km             3.0773 / 0.5833           2.6469 / 0.5417
+9% 对 M0          1.2 km             2.0185 / 0.5000           2.2872 / 0.5000
+7% 对 M0          1.6 km             2.4131 / 0.5833           2.5009 / 0.6250
+
+两窗在本阶梯上给出相同的首次达标档位。9% 对 M0 的两窗在 1.2 km 档均刚好达到台站比例判据。全窗 9% 对 7% 在前一档 2.4 km 时的比值和比例仅为 1.5248 和 0.4167。3.2 km 只对应在这一源检几何和幅度参照下，区分 7% 与 9% 降幅的首个达标档。实验没有插值、估计实测检出概率或反演空间分辨率，也没有覆盖其他频率、圆心、背景、衰减和噪声结构。尺度实验独立于连续介质库，不能将两套试验的半径或任务混合解释。
+
+复现与核验
+
+在本目录运行。脚本默认将输出写入脚本所在目录，可追加 --output 另指定输出目录。
+
+1. 完整离线复算只需 scale_replay.py、scale_inputs.zip 和装有 NumPy 的 Python 3。
+   python scale_replay.py
+   读取 15 份原始波形，核对 M0 参考时刻、归档哈希、原逐源表 28 行、三份七档表及先前审阅表 42 行。档案包为 15,892,620 字节，SHA-256 为 2f0c22f72198c14049139752d92bd3c7c643e1f3fb0453d60f3789d6b9e0b21e。
+
+2. 仅重做统计汇总时带上 scale_replay.py 与 scale_traces.csv 即可，无第三方依赖。
+   python scale_replay.py --from-traces
+   由 2,016 条逐道差值 RMS 和噪声参照重新计算每个比值、逐源统计及双判据。此方式无法重新切窗。两种方式已在相互独立的临时目录验证，三份汇总 CSV 逐字节一致。
+
+3. 在完整原项目内可从归档重新收集输入并复算。
+   python scale_replay.py --collect
+   python test_scale.py
+   第一条命令重建本目录压缩包并核对原提交收据、介质参数和几何。第二条检验严格大于与大于等于的边界、先分源再汇总的顺序及台站完整性。离线包复算从归档合成记录开始，不重新求解波动方程。
+
+以下路径相对于 phase_structure_v4。
+原始波形与单元收据　runs/sparc_resolution_20261109_v2_8fe85b66cf/units/simulate_{介质名}/waveforms.npz 及同目录 commit.json
+原配置和汇总　runs/sparc_resolution_20261109_v2_8fe85b66cf/config.json 及 analysis/resolution_by_source.csv、analysis/resolution_ladder.csv
+介质和几何　assets/synthetic/sparc_resolution_manifest.json、geometry.json 及对应的 *_si.npz
+原实验脚本　code/scripts/run_sparc_resolution_audit.py
+原稿图表　manuscript/phase_parameter_information_v0.8/source_data/F05_resolution_ladder.csv 及 prior_evidence/resolution_ladder.csv
+先前审阅　manuscript/投稿前审阅_20261208/核验/尺度复核.py、尺度复核.csv
+
+本目录中 scale_inputs.csv 记录包内文件到原项目的对应关系及哈希。scale_traces.csv、scale_by_source.csv、scale_ladder.csv、scale_first_pass.csv 分别含 2,016、168、42、6 行。low_pct＝0 表示均匀介质 M0，full 和 P 对应全窗和 P 窗。

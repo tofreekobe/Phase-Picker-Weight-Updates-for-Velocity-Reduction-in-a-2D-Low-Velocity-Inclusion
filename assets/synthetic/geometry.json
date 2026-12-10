@@ -1,0 +1,204 @@
+{
+  "axis_order": [
+    "depth_down_y",
+    "horizontal_north_x"
+  ],
+  "physical_model_cell_centers_origin_yx_m": [
+    50,
+    50
+  ],
+  "coordinate_conversion": "(physical_position_m - model_node_origin_m) / grid_spacing_m; keep fractional locations; Deepwave handles velocity staggering",
+  "sources": [
+    {
+      "source_id": "S01",
+      "x_m": 3000,
+      "depth_m": 12000,
+      "group": "A",
+      "deepwave_location_yx_grid": [
+        119.5,
+        29.5
+      ]
+    },
+    {
+      "source_id": "S02",
+      "x_m": 5000,
+      "depth_m": 12000,
+      "group": "B",
+      "deepwave_location_yx_grid": [
+        119.5,
+        49.5
+      ]
+    },
+    {
+      "source_id": "S03",
+      "x_m": 7000,
+      "depth_m": 12000,
+      "group": "A",
+      "deepwave_location_yx_grid": [
+        119.5,
+        69.5
+      ]
+    },
+    {
+      "source_id": "S04",
+      "x_m": 9000,
+      "depth_m": 12000,
+      "group": "B",
+      "deepwave_location_yx_grid": [
+        119.5,
+        89.5
+      ]
+    },
+    {
+      "source_id": "S05",
+      "x_m": 15000,
+      "depth_m": 12000,
+      "group": "A",
+      "deepwave_location_yx_grid": [
+        119.5,
+        149.5
+      ]
+    },
+    {
+      "source_id": "S06",
+      "x_m": 17000,
+      "depth_m": 12000,
+      "group": "B",
+      "deepwave_location_yx_grid": [
+        119.5,
+        169.5
+      ]
+    },
+    {
+      "source_id": "S07",
+      "x_m": 19000,
+      "depth_m": 12000,
+      "group": "A",
+      "deepwave_location_yx_grid": [
+        119.5,
+        189.5
+      ]
+    },
+    {
+      "source_id": "S08",
+      "x_m": 21000,
+      "depth_m": 12000,
+      "group": "B",
+      "deepwave_location_yx_grid": [
+        119.5,
+        209.5
+      ]
+    }
+  ],
+  "receivers": [
+    {
+      "receiver_id": "R01",
+      "x_m": 1000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        9.5
+      ]
+    },
+    {
+      "receiver_id": "R02",
+      "x_m": 3000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        29.5
+      ]
+    },
+    {
+      "receiver_id": "R03",
+      "x_m": 5000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        49.5
+      ]
+    },
+    {
+      "receiver_id": "R04",
+      "x_m": 7000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        69.5
+      ]
+    },
+    {
+      "receiver_id": "R05",
+      "x_m": 9000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        89.5
+      ]
+    },
+    {
+      "receiver_id": "R06",
+      "x_m": 11000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        109.5
+      ]
+    },
+    {
+      "receiver_id": "R07",
+      "x_m": 13000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        129.5
+      ]
+    },
+    {
+      "receiver_id": "R08",
+      "x_m": 15000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        149.5
+      ]
+    },
+    {
+      "receiver_id": "R09",
+      "x_m": 17000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        169.5
+      ]
+    },
+    {
+      "receiver_id": "R10",
+      "x_m": 19000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        189.5
+      ]
+    },
+    {
+      "receiver_id": "R11",
+      "x_m": 21000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        209.5
+      ]
+    },
+    {
+      "receiver_id": "R12",
+      "x_m": 23000,
+      "depth_m": 1000,
+      "deepwave_location_yx_grid": [
+        9.5,
+        229.5
+      ]
+    }
+  ],
+  "split_note": "A/B split is by source. The same receivers occur in both; not a held-out-station split."
+}

@@ -1,0 +1,16 @@
+{
+  "artifacts": [
+    {
+      "path": "assets/models/seisbench_eqtransformer/original.json.v3",
+      "url": "https://hifis-storage.desy.de/Helmholtz/HelmholtzAI/SeisBench/models/v3/eqtransformer/original.json.v3",
+      "sha256": "e499eeee66e3e86e19caee0f640d6d3ab26b4a99142b9d73d75b078f18df389b",
+      "bytes": 730
+    },
+    {
+      "path": "assets/models/seisbench_eqtransformer/original.pt.v3",
+      "url": "https://hifis-storage.desy.de/Helmholtz/HelmholtzAI/SeisBench/models/v3/eqtransformer/original.pt.v3",
+      "sha256": "c363c59dfb4562ba3b1356fb03dc9c776bbcfe3384b5db22e5ee3689de0a4df9",
+      "bytes": 1597711
+    }
+  ]
+}

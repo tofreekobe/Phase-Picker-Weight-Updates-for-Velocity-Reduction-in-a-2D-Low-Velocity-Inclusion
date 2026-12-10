@@ -1,0 +1,14 @@
+[
+  {
+    "path": "assets/models/seisbench_phasenet/original.json.v2",
+    "url": "https://hifis-storage.desy.de/Helmholtz/HelmholtzAI/SeisBench/models/v3/phasenet/original.json.v2",
+    "sha256": "33a2540c49b87ebc78fe7a913c4d369f394d21b03f2a791713a23eb512b4e282",
+    "bytes": 645
+  },
+  {
+    "path": "assets/models/seisbench_phasenet/original.pt.v2",
+    "url": "https://hifis-storage.desy.de/Helmholtz/HelmholtzAI/SeisBench/models/v3/phasenet/original.pt.v2",
+    "sha256": "184dd85b896eebf8d5967ee15a722a477fa2e4ce479a3b113ecbcb8a6419113f",
+    "bytes": 1112276
+  }
+]

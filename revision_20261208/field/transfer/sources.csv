@@ -1,0 +1,8 @@
+cohort,source_file,source_url,sha256
+CEED,ncedc/2024/0006.parquet,https://huggingface.co/datasets/AI4EPS/CEED/resolve/14ff42cd316731f41c685858e1d96434ac49ac0f/ncedc/2024/0006.parquet?download=true,c7a801d6358b4074f9066cdcad1117a5cebb1a50f8f8f8476fd0c0ec77a62c38
+CEED,scedc/2024/0009.parquet,https://huggingface.co/datasets/AI4EPS/CEED/resolve/14ff42cd316731f41c685858e1d96434ac49ac0f/scedc/2024/0009.parquet?download=true,2c97d376a30f4b8baa857c6ed4aa1ece15ccd446eeeabaa21774e6c8135a48de
+CEED,ncedc/2023/0000.parquet,https://huggingface.co/datasets/AI4EPS/CEED/resolve/14ff42cd316731f41c685858e1d96434ac49ac0f/ncedc/2023/0000.parquet?download=true,eb4e0ba1030a7a3b95ca0042cee4c31bb0bc91a32a2f4000a301a7fe0979083e
+CEED,scedc/2023/0000.parquet,https://huggingface.co/datasets/AI4EPS/CEED/resolve/14ff42cd316731f41c685858e1d96434ac49ac0f/scedc/2023/0000.parquet?download=true,d75aec3456e6df165eccdae44063a7f7a2d2934f07455fccb09cfa6294904c6d
+CEED,ncedc/2023/0007.parquet,https://huggingface.co/datasets/AI4EPS/CEED/resolve/14ff42cd316731f41c685858e1d96434ac49ac0f/ncedc/2023/0007.parquet?download=true,f510f82457ea2497ba802965e86f6a34ae5efc9b7cf2e13096962afd54ed011d
+CEED,scedc/2023/0009.parquet,https://huggingface.co/datasets/AI4EPS/CEED/resolve/14ff42cd316731f41c685858e1d96434ac49ac0f/scedc/2023/0009.parquet?download=true,c0df6a1c657b085b9dac41872bab6ec0da46bd1e067735b691b7f4f67c19d35e
+INSTANCE,Instance_sample_dataset_v3.tar.bz2,https://repo.pi.ingv.it/instance/Instance_sample_dataset_v3.tar.bz2,e5a2308f46149dc81e8cb1d824346cc8b7c6ef45e8dd82d15f7bbfe4955bb8dc

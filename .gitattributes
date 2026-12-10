@@ -1,0 +1,10 @@
+* -text
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.npz binary
+*.gz binary
+# These are byte-checked historical snapshots. Preserve their original line endings.
+reproduction/** -text
+revision_20261208/field/transfer/** -text

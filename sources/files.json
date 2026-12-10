@@ -1,0 +1,76 @@
+[
+  {
+    "group": "parents",
+    "path": "assets/models/seisbench_phasenet/original.json.v2",
+    "url": "https://hifis-storage.desy.de/Helmholtz/HelmholtzAI/SeisBench/models/v3/phasenet/original.json.v2",
+    "sha256": "33a2540c49b87ebc78fe7a913c4d369f394d21b03f2a791713a23eb512b4e282",
+    "bytes": 645
+  },
+  {
+    "group": "parents",
+    "path": "assets/models/seisbench_phasenet/original.pt.v2",
+    "url": "https://hifis-storage.desy.de/Helmholtz/HelmholtzAI/SeisBench/models/v3/phasenet/original.pt.v2",
+    "sha256": "184dd85b896eebf8d5967ee15a722a477fa2e4ce479a3b113ecbcb8a6419113f",
+    "bytes": 1112276
+  },
+  {
+    "group": "parents",
+    "path": "assets/models/seisbench_eqtransformer/original.json.v3",
+    "url": "https://hifis-storage.desy.de/Helmholtz/HelmholtzAI/SeisBench/models/v3/eqtransformer/original.json.v3",
+    "sha256": "e499eeee66e3e86e19caee0f640d6d3ab26b4a99142b9d73d75b078f18df389b",
+    "bytes": 730
+  },
+  {
+    "group": "parents",
+    "path": "assets/models/seisbench_eqtransformer/original.pt.v3",
+    "url": "https://hifis-storage.desy.de/Helmholtz/HelmholtzAI/SeisBench/models/v3/eqtransformer/original.pt.v3",
+    "sha256": "c363c59dfb4562ba3b1356fb03dc9c776bbcfe3384b5db22e5ee3689de0a4df9",
+    "bytes": 1597711
+  },
+  {
+    "group": "ceed",
+    "path": "assets/source_documents/ceed_sample/ncedc/2024/0006.parquet",
+    "url": "https://huggingface.co/datasets/AI4EPS/CEED/resolve/14ff42cd316731f41c685858e1d96434ac49ac0f/ncedc/2024/0006.parquet?download=true",
+    "sha256": "c7a801d6358b4074f9066cdcad1117a5cebb1a50f8f8f8476fd0c0ec77a62c38"
+  },
+  {
+    "group": "ceed",
+    "path": "assets/source_documents/ceed_sample/ncedc/2023/0000.parquet",
+    "url": "https://huggingface.co/datasets/AI4EPS/CEED/resolve/14ff42cd316731f41c685858e1d96434ac49ac0f/ncedc/2023/0000.parquet?download=true",
+    "sha256": "eb4e0ba1030a7a3b95ca0042cee4c31bb0bc91a32a2f4000a301a7fe0979083e"
+  },
+  {
+    "group": "ceed",
+    "path": "assets/source_documents/ceed_sample/ncedc/2023/0007.parquet",
+    "url": "https://huggingface.co/datasets/AI4EPS/CEED/resolve/14ff42cd316731f41c685858e1d96434ac49ac0f/ncedc/2023/0007.parquet?download=true",
+    "sha256": "f510f82457ea2497ba802965e86f6a34ae5efc9b7cf2e13096962afd54ed011d"
+  },
+  {
+    "group": "instance",
+    "path": "assets/source_documents/instance_sample/Instance_sample_dataset_v3.tar.bz2",
+    "url": "https://repo.pi.ingv.it/instance/Instance_sample_dataset_v3.tar.bz2",
+    "sha256": "e5a2308f46149dc81e8cb1d824346cc8b7c6ef45e8dd82d15f7bbfe4955bb8dc",
+    "bytes": 1777063900
+  },
+  {
+    "group": "ceed-current",
+    "path": "assets/source_documents/ceed_current/ncedc/2024/0006.parquet",
+    "sha256": "f78e7f01758c60ed5f18dfec6b6014a483ab46aa57d96edad6c0d9060542f9b6",
+    "bytes": 288353283,
+    "url": "https://huggingface.co/datasets/AI4EPS/CEED/resolve/3676395a1aea2ba454c44af00e11704cdc557564/ncedc/2024/0006.parquet?download=true"
+  },
+  {
+    "group": "ceed-current",
+    "path": "assets/source_documents/ceed_current/ncedc/2023/0000.parquet",
+    "sha256": "9762c3f6be37f520ae2b445fa4baf93367e37838ce5de741975cbf2e463adff9",
+    "bytes": 610408779,
+    "url": "https://huggingface.co/datasets/AI4EPS/CEED/resolve/3676395a1aea2ba454c44af00e11704cdc557564/ncedc/2023/0000.parquet?download=true"
+  },
+  {
+    "group": "ceed-current",
+    "path": "assets/source_documents/ceed_current/ncedc/2023/0007.parquet",
+    "sha256": "58786e338c85d8fec65da5283201c2ffbe07c7810535606c8003ff346b2def7c",
+    "bytes": 93881982,
+    "url": "https://huggingface.co/datasets/AI4EPS/CEED/resolve/3676395a1aea2ba454c44af00e11704cdc557564/ncedc/2023/0007.parquet?download=true"
+  }
+]

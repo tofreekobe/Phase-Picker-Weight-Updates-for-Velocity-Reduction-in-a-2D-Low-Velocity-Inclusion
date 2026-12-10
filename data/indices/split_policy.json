@@ -1,0 +1,10 @@
+{
+  "seed": 20261103,
+  "sequence_rule": "Transitive grouping of events within72h and approx20km epicentral distance, within dataset; conservative heuristic, not a verified seismological sequence catalogue.",
+  "CEED": "Official2024test preserved; sequence groups containing test stay test; remaining2023 groups80/20 train/validation.",
+  "GeoNet": "Sequence-group hash70/15/15 train/validation/test.",
+  "INSTANCE": "All records external_test for main recipe; within_dataset_split is a diagnostic proposal only, not authorization to tune on external confirmation data.",
+  "station_holdout": "Separate flag ~20%. For station-generalization experiment, exclude ALL flagged stations from training; baseline event split alone does not provide station independence.",
+  "test_protection": "No learned preprocessing, threshold selection or model tuning using test records. QA checks only.",
+  "units": "All primary records expose ENZ100Hz m/s. CEED multiply by1e-6. Counts and acceleration excluded from primary index."
+}
